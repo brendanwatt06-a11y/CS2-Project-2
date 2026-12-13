@@ -42,7 +42,7 @@ class Hangman(QMainWindow, Ui_MainWindow):
         self.seeyourscore_pushButton.clicked.connect(self.scoreboard)
         self.retry_pushButton.clicked.connect(self.clear)
 
-    def menu_window(self) -> tuple[str, str]:
+    def menu_window(self) -> None:
         '''Display the menu window where the user can choose difficulty'''
         if self.easy_radioButton.isChecked():
             self.__difficulty_choice = 'easy'
