@@ -2,8 +2,6 @@ from gui import Ui_MainWindow
 from PyQt6.QtWidgets import QMainWindow
 import random
 import csv
-import re
-from PyQt6.QtCore import QTimer
 
 class Hangman(QMainWindow, Ui_MainWindow):
 
