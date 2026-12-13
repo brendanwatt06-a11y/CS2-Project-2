@@ -1,11 +1,11 @@
 from PyQt6.QtWidgets import QApplication
-from logic import gui
+from logic import Hangman
 import sys
 
 def main() -> None:
     '''Main function to run Hangman'''
     app = QApplication(sys.argv)
-    windows = gui()
+    windows = Hangman()
     windows.show()
     sys.exit(app.exec())
 
